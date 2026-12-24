@@ -69,4 +69,39 @@ const styles = StyleSheet.create({
   buttonText: { color: "#ffffff", fontWeight: "900", fontSize: 16 },
   track: { height: 10, borderRadius: 999, overflow: "hidden" },
   fill: { height: "100%", borderRadius: 999 },
+  statCard: {
+    flexGrow: 1,
+    flexBasis: 150,
+    borderWidth: 1,
+    borderRadius: 20,
+    padding: 17,
+    gap: 5,
+  },
+  statLabel: { fontSize: 12, fontWeight: "900", letterSpacing: 1, textTransform: "uppercase" },
+  statValue: { fontSize: 30, lineHeight: 34, fontWeight: "950", letterSpacing: -0.8 },
 });
+
+export function StatCard({
+  theme,
+  label,
+  value,
+  detail,
+}: {
+  theme: Theme;
+  label: string;
+  value: string;
+  detail: string;
+}) {
+  return (
+    <View
+      style={[
+        styles.statCard,
+        { backgroundColor: theme.surface, borderColor: theme.line },
+      ]}
+    >
+      <Text style={[styles.statLabel, { color: theme.muted }]}>{label}</Text>
+      <Text style={[styles.statValue, { color: theme.text }]}>{value}</Text>
+      <Text style={{ color: theme.muted }}>{detail}</Text>
+    </View>
+  );
+}

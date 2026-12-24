@@ -1,15 +1,17 @@
 # JEE Study Mobile App
 
-A professional React Native + Expo starter for Android, iOS and web, built by
+A professional React Native + Expo JEE study app for Android, iOS and web, built by
 **Ak / BITS-BEYOND-CTRL**.
 
 ## What is included
 
-- Today dashboard with starter progress and focus topics
-- Physics, Chemistry and Maths topic filters
-- Topic status updates: not started, in progress, revised and weak area
-- 25-minute focus timer
-- Profile and appearance settings
+- Today command centre with readiness, daily goal, streak and focus topics
+- Complete 54-unit JEE syllabus with search and weak/due/revised filters
+- Per-topic checklists, confidence, revisions, PYQ counts and spaced due dates
+- 36 formula flashcards with know/weak and weak-only revision
+- Mock-test logging, target gap, subject analytics and mistake log
+- 25/50/90-minute focus timer with session logging
+- Achievements, goals, profile and appearance settings
 - Light and dark themes
 - On-device persistence with AsyncStorage
 - Safe-area-aware mobile layout and accessible touch targets
