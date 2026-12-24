@@ -9,7 +9,7 @@
 - Search and status filters for weak, due and revised topics.
 - Per-topic theory/formula/PYQ/test checklists, confidence, revisions,
   PYQ counts and spaced-revision due dates.
-- 36 formula flashcards with flip, know/weak, shuffle and weak-only deck.
+- 60 formula flashcards with flip, know/weak, shuffle and weak-only deck.
 - Mock-test logging, target gap, best/average score and subject analytics.
 - Mistake log with fixed/open tracking.
 - 25/50/90-minute focus timer with session logging.
@@ -25,3 +25,6 @@
 - Focus timer, progress calculation and weak-topic prioritisation.
 - Light/dark themes and on-device persistence.
 - Strict TypeScript, tests, privacy notes and professional documentation.
+
+## v2.1.0 — 2026-12-24
+- Formula deck expanded 36 to 60 (20 per subject); saved progress merges new cards by id.

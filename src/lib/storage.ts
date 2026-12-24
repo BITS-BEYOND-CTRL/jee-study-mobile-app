@@ -41,7 +41,7 @@ function sanitizeState(value: unknown): AppState {
   return {
     version: 2,
     topics: mergeTopics(saved.topics),
-    formulas: Array.isArray(saved.formulas) && saved.formulas.length ? saved.formulas : initialState.formulas,
+    formulas: (() => { const savedCards = Array.isArray(saved.formulas) ? saved.formulas : []; const byId = new Map(savedCards.map((c: any) => [c.id, c])); return initialState.formulas.map((c: any) => byId.get(c.id) ?? c); })(),
     mocks: Array.isArray(saved.mocks) ? saved.mocks.slice(0, 100) : [],
     mistakes: Array.isArray(saved.mistakes) ? saved.mistakes.slice(0, 300) : [],
     sessions: Array.isArray(saved.sessions) ? saved.sessions.slice(0, 1000) : [],

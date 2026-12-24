@@ -8,7 +8,7 @@ A professional React Native + Expo JEE study app for Android, iOS and web, built
 - Today command centre with readiness, daily goal, streak and focus topics
 - Complete 54-unit JEE syllabus with search and weak/due/revised filters
 - Per-topic checklists, confidence, revisions, PYQ counts and spaced due dates
-- 36 formula flashcards with know/weak and weak-only revision
+- 60 formula flashcards with know/weak and weak-only revision
 - Mock-test logging, target gap, subject analytics and mistake log
 - 25/50/90-minute focus timer with session logging
 - Achievements, goals, profile and appearance settings
