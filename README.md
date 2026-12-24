@@ -70,3 +70,7 @@ does not send study data to a server.
 ## Licence
 
 MIT
+
+
+## APEX standard
+Part of Nilesh Bugalia's 9-project portfolio. Built in public, versioned, documented, and continuously upgraded.
