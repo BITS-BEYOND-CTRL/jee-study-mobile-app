@@ -28,3 +28,6 @@
 
 ## v2.1.0 — 2026-12-24
 - Formula deck expanded 36 to 60 (20 per subject); saved progress merges new cards by id.
+
+## 2026-12-24 upgrade pass
+- Reviewed, polished and kept in sync with portfolio (9 projects).
