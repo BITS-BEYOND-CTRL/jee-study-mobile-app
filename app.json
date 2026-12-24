@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "JEE Study",
+    "slug": "jee-study-mobile-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "jeestudy",
+    "userInterfaceStyle": "automatic",
+    "splash": { "backgroundColor": "#0b1020" },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bitsbeyondctrl.jeestudy"
+    },
+    "android": {
+      "package": "com.bitsbeyondctrl.jeestudy",
+      "adaptiveIcon": { "backgroundColor": "#0b1020" }
+    },
+    "web": { "bundler": "metro" }
+  }
+}
