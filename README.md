@@ -1,5 +1,7 @@
 # JEE Study Mobile App
 
+> 🌐 **Live website:** not deployed — run locally (see instructions below). Portfolio: [https://bits-beyond-ctrl.github.io/](https://bits-beyond-ctrl.github.io/)
+
 A professional React Native + Expo JEE study app for Android, iOS and web, built by
 **Ak / BITS-BEYOND-CTRL**.
 
